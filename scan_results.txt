@@ -1,0 +1,31 @@
+# Nmap 7.99 scan initiated Mon Jun 29 18:56:02 2026 as: nmap -sS -oN scan_results.txt 192.168.29.0/24
+Nmap scan report for reliance.reliance (192.168.29.1)
+Host is up (0.0030s latency).
+Not shown: 991 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+22/tcp   closed ssh
+53/tcp   open   domain
+80/tcp   open   http
+443/tcp  open   https
+2869/tcp closed icslap
+7443/tcp open   oracleas-https
+8080/tcp open   http-proxy
+8200/tcp closed trivnet1
+8443/tcp open   https-alt
+MAC Address: 8C:83:94:AA:AE:88 (Arcadyan)
+
+Nmap scan report for 192.168.29.141
+Host is up (0.0072s latency).
+All 1000 scanned ports on 192.168.29.141 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 16:FC:4D:99:84:E7 (Unknown)
+
+Nmap scan report for 192.168.29.89
+Host is up (0.00044s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+# Nmap done at Mon Jun 29 18:56:10 2026 -- 256 IP addresses (3 hosts up) scanned in 7.80 seconds
